@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #014E56;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+section {
+    color: white;
+}
+
+.box {
+    background-color: #014E56;
+    height: 517px;
+}
+
+.coco {
+    margin-left: 400px;
+    position: relative;
+    bottom: 70px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+
+}
+
+h1 {
+    margin-top: 120px;
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 100px;
+    letter-spacing: 0px;
+
+}
+
+li {
+    list-style: none;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.btn {
+    width: 153px;
+    height: 48px;
+    border-radius: 100px;
+    background-color: #014E56;
+    border: 1px solid white;
+    color: white;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+
+}
+
+.vet {
+    background-color: #004047;
+}
+
+.vuv {
+    text-align: center;
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.mrbox {
+    background-color: #004047;
+    height: 661px;
+}
+
+.cards {
+    width: 350px;
+    height: 274.72576904296875px;
+    background-color: #012F34;
+    margin-top: 69.5px;
+}
+
+.cardss {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.bubu {
+    margin-left: 30px;
+}
+
+.center {
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+li:hover {
+    color: orangered;
+    transition: 2s;
+}
+
+
+
+.bigbox {
+    height: 350px;
+    background-color: #012F34;
+
+}
+
+.fuflo {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+
+}
+
+.nglobal {
+    display: flex;
+    margin-top: 57px;
+    justify-content: center;
+    gap: 80px;
+}
+
+.megabox {
+    background-color: #F67E7E;
+    height: 200px;
+}
+
+
+
+.bock {
+    background-color: #F67E7E;
+    display: flex;
+    justify-content: center;
+    gap: 84px;
+}
+
+.kock {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    margin-top: 84px;
+
+}
+
+.btu {
+    width: 153px;
+    height: 48px;
+    background-color: #F67E7E;
+    border-radius: 100px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    border: 1px solid black;
+    margin-top: 84px;
+
+}
+
+.notbig {
+    background-color: #002529;
+    height: 84px;
+}
+
+.space {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.twetre {
+    margin-left: 100%;
+    width: 800px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:992px) {
+
+    .sect-one {
+        padding: 100px 20px;
+        flex-direction: column;
+        margin: 0 auto;
+
+    }
+
+    .header {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        top: 2px;
+        text-align: center;
+
+    }
+
+    .p {
+        text-align: center;
+        position: relative;
+        left: 100px;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .section-two {
+        height: 870px;
+    }
+
+    .card {
+        width: 331px;
+        height: 311px;
+    }
+
+    .bg {
+        height: 17px;
+    }
+
+    h3 {
+        font-family: Livvic;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 32px;
+        letter-spacing: 0px;
+
+    }
+
+    .app {
+        width: 16px;
+    }
+
+    .asd {
+        width: 95.96813201904297px;
+        height: 24.466020584106445px;
+    }
+
+    .footer {
+        padding: 0 20px;
+    }
+
+}
+
+@media (max-width:576px) {
+
+    ul {
+        display: none;
+
+    }
+
+    .im {
+        display: block;
+        position: relative;
+        right: 30px;
+    }
+
+    .ji {
+        position: relative;
+        left: 20px;
+    }
+
+    .p {
+        width: 327px;
+    }
+
+    .section-two {
+        height: 1270px;
+    }
+
+    .imgs {
+        flex-direction: column;
+    }
+
+    .section-three {
+        height: 700px;
+    }
+
+    .set {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .fot {
+        flex-direction: column;
+        display: flex;
+        gap: 10px;
+        position: relative;
+        left: 190px;
+    }
+
+
+
+}
